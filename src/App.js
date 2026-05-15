@@ -4,6 +4,7 @@ import Overview from './components/Overview';
 import Footer from './components/Footer';
 import Reviews from './components/Reviews';
 import PropertySection from './components/PropertySection';
+import {ScrollButton} from './components/ScrollButton';
 import './App.css';
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
       <Overview />
       <Reviews />
       <PropertySection />
+      <ScrollButton />
       <Footer />
     </div>
   );
