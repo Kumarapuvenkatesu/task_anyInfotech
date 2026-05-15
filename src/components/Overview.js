@@ -152,7 +152,10 @@ const Overview = () => {
         <Grid
           container
           spacing={4}
-          sx={{ display: "grid", gridTemplateColumns: "auto auto" }}
+          sx={{ display: "grid",   gridTemplateColumns: {
+          xs: "1fr",
+          sm: "1fr 1fr",
+        },}}
         >
           <Grid item xs={12} md={7.7}>
             <Card
