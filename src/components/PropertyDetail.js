@@ -42,7 +42,12 @@ const PropertyDetail = () => {
           },
         }}
       >
-        <Stack direction="row" spacing={2} alignItems="center" flexWrap="wrap">
+        <Stack  direction={{
+    xs: "column",
+    sm: "row",
+  }} 
+  gap={{xs:2}}
+    spacing={2} alignItems="center" flexWrap="wrap">
           <Select
             defaultValue="Buy"
             size="small"
@@ -266,7 +271,10 @@ const PropertyDetail = () => {
       <Grid
         container
         spacing={1.5}
-        sx={{ mb: 2, display: "grid", gridTemplateColumns: "repeat(2,1fr)" }}
+        sx={{ mb: 2, display: "grid",  gridTemplateColumns: {
+          xs: "1fr",
+          sm: "1fr 1fr",
+        },}}
       >
         <Grid item xs={12} md={6}>
           <Box
@@ -290,7 +298,10 @@ const PropertyDetail = () => {
           <Grid
             container
             spacing={1.5}
-            sx={{ display: "grid", gridTemplateColumns: "repeat(2,1fr)" }}
+            sx={{ display: "grid",  gridTemplateColumns: {
+          xs: "1fr",
+          sm: "1fr 1fr",
+        }, }}
           >
             <Grid item xs={6}>
               <Box
